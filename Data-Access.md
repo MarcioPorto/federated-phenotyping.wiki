@@ -2,7 +2,7 @@ This project makes use of two datasets, both of which require a formal process f
 
 # MIMIC-III 
 
-Coming soon.
+Follow [these instructions](https://mimic.physionet.org/gettingstarted/access/) to request access. Note that you need to complete the "Data or Specimens Only Research" online training prior to requesting access. Message me on the OpenMined Slack (@marcio) for a description of our "research topic" and/or any other questions you might have.
 
 # i2b2 Obesity challenge dataset
 
